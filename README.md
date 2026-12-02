@@ -6,6 +6,14 @@ T-Lessons is an independent, non-commercial educational initiative created by **
 
 The website is currently a **work in progress**. Free lessons, revision resources and information about preparing for industry placements are planned. **No lessons or guides are published yet**, and there are no accounts, fees or booking services.
 
+## Open source and contributions
+
+T-Lessons is open source under the [Apache License 2.0](LICENSE). Everyone is welcome to propose improvements, report issues and contribute through GitHub pull requests.
+
+Contributions are reviewed before being merged. Please do not submit student records, private personal information, confidential material or content you do not have the rights to share.
+
+The Apache 2.0 licence allows use, modification and redistribution of covered materials under its terms. It does not grant trademark rights or make forks official or endorsed by the project.
+
 ## Website and contact
 
 - Website: [tlessons.co.uk](https://tlessons.co.uk/)
