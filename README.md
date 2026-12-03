@@ -6,6 +6,10 @@ T-Lessons is an independent, non-commercial educational initiative created by **
 
 The website is currently a **work in progress**. Free lessons, revision resources and information about preparing for industry placements are planned. **An example placement preparation lesson is available**, and there are no accounts, fees or booking services.
 
+## Project scope
+
+T-Lessons focuses on education, revision, employability skills, interview preparation and understanding what employers look for. Industry placement preparation is educational only. T-Lessons does not provide placement listings, employer-student matching, placement applications, recruitment or placement management. Contributions should respect this scope. The project aims to complement, rather than duplicate, dedicated placement platforms.
+
 ## Open source and contributions
 
 T-Lessons is open source under the [Apache License 2.0](LICENSE). Everyone is welcome to propose improvements, report issues and contribute through GitHub pull requests.
