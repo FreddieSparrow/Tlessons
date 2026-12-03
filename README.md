@@ -27,6 +27,10 @@ The Apache 2.0 licence allows use, modification and redistribution of covered ma
 
 [Student CV Maker](https://studentcvmaker.co.uk/) is a separate free service that helps students create CVs. It is owned and operated by **Freddie Sparrow Limited**, of which Freddie Sparrow is a director. Student CV Maker has its own terms and privacy notice, and its use is optional.
 
+## External placement resource
+
+[T-Placement](https://tplacement.co.uk/) is an independent third-party initiative designed to help T Level students find industry placements. Its platform is in development. It is separate from T-Lessons, and use is optional and subject to its own terms and privacy information.
+
 ## Independence
 
 T-Lessons is created and operated by Freddie Sparrow personally, **not by Freddie Sparrow Limited**. It is not affiliated with or endorsed by the Department for Education, the UK Government or any T Level awarding organisation. T-Lessons is not an official T Level provider or awarding body.
