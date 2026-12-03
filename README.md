@@ -4,7 +4,7 @@
 
 T-Lessons is an independent, non-commercial educational initiative created by **Freddie Sparrow** for students in the United Kingdom, focusing on T Levels in England.
 
-The website is currently a **work in progress**. Free lessons, revision resources and information about preparing for industry placements are planned. **No lessons or guides are published yet**, and there are no accounts, fees or booking services.
+The website is currently a **work in progress**. Free lessons, revision resources and information about preparing for industry placements are planned. **An example placement preparation lesson is available**, and there are no accounts, fees or booking services.
 
 ## Open source and contributions
 
@@ -30,3 +30,5 @@ T-Lessons is created and operated by Freddie Sparrow personally, **not by Freddi
 See the website for its privacy notice, terms, educational disclaimer, safeguarding information and accessibility statement.
 
 © 2026 Freddie Sparrow.
+
+See [Lessons](lessons.html) and the [contributor lesson template](LESSON_TEMPLATE.md).
