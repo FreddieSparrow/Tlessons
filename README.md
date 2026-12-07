@@ -31,6 +31,10 @@ The Apache 2.0 licence allows use, modification and redistribution of covered ma
 
 [T-Placement](https://tplacement.co.uk/) is an independent third-party initiative designed to help T Level students find industry placements. Its platform is in development. It is separate from T-Lessons, and use is optional and subject to its own terms and privacy information.
 
+## External revision resource
+
+[T-SkiLL](https://www.t-skill.co.uk/) is an independent third-party revision platform for T Level students. It is separate from T-Lessons; use is optional and subject to its own terms and privacy information. Listing external resources does not imply a partnership or endorsement.
+
 ## Independence
 
 T-Lessons is created and operated by Freddie Sparrow personally, **not by Freddie Sparrow Limited**. It is not affiliated with or endorsed by the Department for Education, the UK Government or any T Level awarding organisation. T-Lessons is not an official T Level provider or awarding body.
