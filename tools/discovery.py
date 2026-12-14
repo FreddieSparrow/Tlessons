@@ -85,6 +85,7 @@ def write_editions(topics, sources, paths, tskill):
             resource=tskill+paths[key]+'#:~:text='+quote(name,safe='').replace('-','%2D')
             label,link=sources[d['source']]
             chunks=['# '+d['title'],f'[T-Lessons]({address(slug)}) · {topic} · {d["minutes"]} min',d['summary'],
+                    '**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).',
                     '## '+q,a,'## '+d['headline']]
             for n,(head,body) in enumerate(d['steps'],1):
                 chunks.extend([f'### {n}. {head}',body])
@@ -95,7 +96,7 @@ def write_editions(topics, sources, paths, tskill):
                 chunks.extend(['### '+question,answer])
             chunks.extend(['## Further reading',f'[{label}]({link})',
                            f'Optional revision on T-SkiLL — [{name}]({resource}). {hint}',
-                           'Follow your college’s guidance and the instructions for your course.'])
+                           'Check reliable sources and applicable requirements before relying on this guidance.'])
             md='\n\n'.join(chunks)
             write(slug+'.md',md)
             full.append(md)

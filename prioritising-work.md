@@ -4,6 +4,8 @@
 
 Spot tasks that depend on others and agree what to do first.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How should I prioritise two tasks with similar deadlines?
 
 Identify which task other people need first. Work backwards from both deadlines, include time for review and agree a change with your supervisor if the work will not fit.
@@ -56,4 +58,4 @@ Flag the clash immediately and ask about a different reviewer or a revised deadl
 
 Optional revision on T-SkiLL — [Gantt Charts, Kanban Boards and Precedence Tables](https://tskill.co.uk/t-levels/digital-support-and-security/introduction-to-digital-support#:~:text=Gantt%20Charts%2C%20Kanban%20Boards%20and%20Precedence%20Tables). Show which jobs are waiting for another task to finish.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

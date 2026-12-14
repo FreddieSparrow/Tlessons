@@ -4,6 +4,8 @@
 
 Write a clear subject line, explain what you need and make it easy to reply.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How do I ask for something in a work email?
 
 Name the task in the subject line. After a greeting, give a sentence of context, ask for one clear action and explain any deadline. Check the recipient and attachments before sending.
@@ -66,4 +68,4 @@ Confirm the intended recipients, the correct version and permission to share it.
 
 Optional revision on T-SkiLL — [Digital Communications Responsibilities](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Digital%20Communications%20Responsibilities). Consider who should receive a message and what information they need.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

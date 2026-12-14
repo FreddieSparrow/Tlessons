@@ -4,6 +4,8 @@
 
 Improve headings, links and image descriptions on a college event page.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How can I make web content easier to navigate?
 
 Use descriptive headings, links that name their destination and text alternatives for informative images. Put essential details such as dates and directions in visible page text.
@@ -56,4 +58,4 @@ Read the links in isolation. Each should make sense without the surrounding para
 
 Optional revision on T-SkiLL — [Importance of Digital Inclusion](https://tskill.co.uk/t-levels/digital-support-and-security/emerging-issues#:~:text=Importance%20of%20Digital%20Inclusion). Consider how the same event information can work for different readers.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

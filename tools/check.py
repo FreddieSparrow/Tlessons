@@ -79,6 +79,9 @@ for d in lessons:
     slug=d['slug']
     md = (root/(slug+'.md')).read_text(encoding='utf-8')
     assert md.strip() in full and answers[slug][1] in md
+    assert 'Before relying on this guidance, carry out your own independent research' in md
+    assert 'Before relying on this guidance, carry out your own independent research' in pages[slug+'.html'].source
+    assert pages[slug+'.html'].source.index('Independent guidance:') < pages[slug+'.html'].source.index('id="quick-answer"')
     assert BASE+slug+'.md' in llms and slug+'.html' in pages['lessons.html'].links
     assert any(d['ts'][1] in unquote(link) for link in pages[slug+'.html'].links)
 print(f'Checked {len(pages)} HTML files, {len(locations)} sitemap entries, {len(lessons)} lessons and all internal page links.')

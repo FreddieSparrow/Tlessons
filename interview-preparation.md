@@ -4,6 +4,8 @@
 
 Research an employer, practise your opening answer and prepare a question of your own.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How do I prepare for a T Level placement interview?
 
 Find one thing the employer does, choose a real example of a skill you could bring and practise connecting the two aloud. Prepare a question for the team and check the interview arrangements.
@@ -54,4 +56,4 @@ Put your script away. Give the answer twice using three prompts and let the word
 
 Optional revision on T-SkiLL — [Organisation Purposes and Sectors](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Organisation%20Purposes%20and%20Sectors). Use the organisation’s purpose to explain why you want to work there.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

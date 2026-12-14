@@ -239,6 +239,7 @@ for idx,d in enumerate(lessons):
         <div class="top"><span class="tile">{icon(d['icon'])}</span>{meta(d)}</div>
         <h1>{d['title']}</h1>
         <p class="lead">{d['summary']}</p>
+        <p class="small"><strong>Independent guidance:</strong> This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. <a href="disclaimer.html">Educational disclaimer</a>.</p>
       </div>
       <aside aria-label="Related revision">
         <div class="revision">
@@ -273,7 +274,7 @@ for idx,d in enumerate(lessons):
         <section class="further">
           <h2>Further reading</h2>
           {related}
-          <p class="small">This independent practice lesson is supplementary. Follow your college’s guidance and the instructions for your course.</p>
+          <p class="small">Check reliable sources and applicable requirements before relying on this guidance.</p>
         </section>
         <section class="related"><h2>More in {topics[d['topic']].lower()}</h2><ul>{other}</ul></section>
         <div class="next"><small>{'Next lesson' if idx+1<len(lessons) else 'Back to the library'}</small>{nextlink}</div>

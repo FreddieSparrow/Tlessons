@@ -4,6 +4,8 @@
 
 Ask for a specific example, check your understanding and act on one change.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What should I do with vague feedback?
 
 Ask for one example, summarise the problem in your own words and agree a small change. Ask the person to try the revised version and tell you whether it helped.
@@ -58,4 +60,4 @@ A new reader can complete the step that previously caused confusion.
 
 Optional revision on T-SkiLL — [Troubleshooting Conversations: Active Listening, Open Questions and De-escalation](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Troubleshooting%20Conversations%3A%20Active%20Listening%2C%20Open%20Questions%20and%20De%2Descalation). Notice how an open question helps you identify the real issue.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

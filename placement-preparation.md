@@ -4,6 +4,8 @@
 
 Plan your first day, check the arrangements and decide what you want to learn.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What should I check before starting an industry placement?
 
 Confirm approval with your education provider. Check when and where to arrive, who will meet you, what to wear or bring and how to report a delay. Agree a learning goal with your supervisor.
@@ -55,4 +57,4 @@ For example, the exact entrance and the name of the person meeting you.
 
 Optional revision on T-SkiLL — [Supporting End Users, Managers and Colleagues](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Supporting%20End%20Users%2C%20Managers%20and%20Colleagues). Identify who can guide you and who will use your work.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

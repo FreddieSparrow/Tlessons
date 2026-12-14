@@ -4,6 +4,8 @@
 
 Build a realistic timetable around college, placement days and rest.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How do I fit revision around a placement?
 
 Plan short sessions around fixed commitments. Start each session with a question, answer it without notes, check your work and schedule another attempt at the parts you missed.
@@ -58,4 +60,4 @@ Use the spare slot or move the highest-priority task. Keep the rest of the week 
 
 Optional revision on T-SkiLL — [A revision routine that works.](https://tskill.co.uk/guides/how-to-revise-for-the-t-level-core-exam#:~:text=A%20revision%20routine%20that%20works.). Use the routine as a starting point, then adjust it to fit your week.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

@@ -4,6 +4,8 @@
 
 Compare two claims, trace the original evidence and explain which to trust.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How can I tell if a source is suitable?
 
 Check who published it, when it was updated and whether it covers the exact issue. Trace important claims back to their original evidence and resolve conflicting advice with the responsible person.
@@ -54,4 +56,4 @@ The source title, who published it, the date or version, where you found it and 
 
 Optional revision on T-SkiLL — [Sources of Knowledge and Judging Their Reliability and Validity](https://tskill.co.uk/t-levels/digital-support-and-security/introduction-to-digital-support#:~:text=Sources%20of%20Knowledge%20and%20Judging%20Their%20Reliability%20and%20Validity). Ask whether a source is trustworthy and whether it answers this particular question.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

@@ -4,6 +4,8 @@
 
 Choose test data, check the limits of a rule and catch a boundary error.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What is boundary value testing?
 
 Boundary value testing checks how a rule behaves at and around its limits. For an integer range, compare expected and actual results just below, at and just above each limit.
@@ -58,4 +60,4 @@ Check blank input, letters and decimals separately. Those cases test input handl
 
 Optional revision on T-SkiLL — [Creating Test Data and Test Plans](https://tskill.co.uk/t-levels/digital-software-development/introduction-to-programming#:~:text=Creating%20Test%20Data%20and%20Test%20Plans). Compare the inputs in your plan with the boundaries of the rule.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

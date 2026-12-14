@@ -4,6 +4,8 @@
 
 Pick out the instruction, the topic and the details that shape your answer.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How do I work out what an exam question wants?
 
 Find the command word, identify the topic and check how many points the question requests. Link each point to a detail in the scenario and review the guidance for your qualification.
@@ -55,4 +57,4 @@ No. It is a practice response. Follow the guidance and marking criteria for your
 
 Optional revision on T-SkiLL — [How to answer exam questions, Part 1 of 4: Read the question](https://tskill.co.uk/t-levels/digital-software-development/security#:~:text=How%20to%20answer%20exam%20questions%2C%20Part%201%20of%204%3A%20Read%20the%20question). Look for the command word and the limits of the question.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

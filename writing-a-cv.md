@@ -4,6 +4,8 @@
 
 Turn a college project into a CV entry that shows what you can do.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What can I put on a CV without paid experience?
 
 Use college projects, hobbies or volunteering to demonstrate the skills listed in the role. For each example, describe one action you took, who it helped and what changed.
@@ -55,4 +57,4 @@ It overstates your responsibility. Name the task you actually led so you can exp
 
 Optional revision on T-SkiLL — [Providing Digital Support: Roles, Responsibilities and Skills](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Providing%20Digital%20Support%3A%20Roles%2C%20Responsibilities%20and%20Skills). Pick one skill a support role needs and show how you have practised it.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

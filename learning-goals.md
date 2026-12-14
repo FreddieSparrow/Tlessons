@@ -4,6 +4,8 @@
 
 Agree a small task with your supervisor and decide how to show progress.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## How do I set a useful placement goal?
 
 Agree on a specific task, the support you will have, a deadline and a way to check your work. Pick a review date with your supervisor.
@@ -54,4 +56,4 @@ It clarifies what success looks like and lets you choose a suitable way to demon
 
 Optional revision on T-SkiLL — [Benefits of Professional Development](https://tskill.co.uk/t-levels/digital-support-and-security/emerging-issues#:~:text=Benefits%20of%20Professional%20Development). Think about how practising a new skill could help the wider team.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

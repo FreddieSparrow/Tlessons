@@ -4,6 +4,8 @@
 
 Tell a clear story about a problem you solved and the part you played.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What does STAR mean in an interview?
 
 STAR stands for situation, task, action and result. Briefly explain the problem and your responsibility, describe what you personally did and finish with the outcome.
@@ -60,4 +62,4 @@ A specific contribution and an observable outcome. Say what you did and how you 
 
 Optional revision on T-SkiLL — [Stages of a High-Level Problem-Solving Process](https://tskill.co.uk/t-levels/digital-software-development/problem-solving#:~:text=Stages%20of%20a%20High%2DLevel%20Problem%2DSolving%20Process). Choose a problem you solved and explain how you checked the result.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.

@@ -4,6 +4,8 @@
 
 Turn a vague request into a user need and a result you can test.
 
+**Independent guidance:** This lesson provides optional, general educational guidance only. The suggested activities, methods and examples are not mandatory instructions or official assessment requirements. Before relying on this guidance, carry out your own independent research and verify relevant information using reliable sources. Follow the applicable requirements of your college, employer and awarding organisation. T-Lessons does not replace official educational or professional guidance. [Educational disclaimer](https://tlessons.co.uk/disclaimer.html).
+
 ## What is a user story in software development?
 
 A user story describes who needs something, what they want to do and why it matters. Add acceptance criteria so the team can check whether the result meets that need.
@@ -56,4 +58,4 @@ It defines the empty state and prevents misleading reminders.
 
 Optional revision on T-SkiLL — [Meeting User Needs and Quality Expectations](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Meeting%20User%20Needs%20and%20Quality%20Expectations). Compare what a user needs with the result your software delivers.
 
-Follow your college’s guidance and the instructions for your course.
+Check reliable sources and applicable requirements before relying on this guidance.
