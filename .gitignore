@@ -1,0 +1,16 @@
+# Keep local files and potentially confidential materials out of the public repository.
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.pdf
+*.log
+private/
+secrets/
+backups/
