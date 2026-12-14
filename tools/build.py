@@ -105,6 +105,7 @@ def page(slug,title,desc,main,cls=''):
       <nav aria-label="External resources">
         <h2>External resources</h2>
         {ext(tskill,'T-SkiLL')}
+        {ext('https://tplacement.co.uk/','T-Placement')}
         {ext('https://studentcvmaker.co.uk/','Student CV Maker')}
         {ext('https://www.tlevels.gov.uk/students','Official T Levels site')}
       </nav>
