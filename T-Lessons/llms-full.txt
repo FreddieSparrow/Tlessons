@@ -1,0 +1,945 @@
+# T-Lessons
+
+> T-Lessons is a free, independent collection of practical lessons for T Level students in England. Freddie Sparrow runs the project personally. No account is needed.
+
+These supplementary resources do not replace college or awarding organisation instructions. T-Lessons does not arrange placements or handle applications. T-SkiLL is an optional, independent revision service.
+
+
+---
+
+# Preparing for an interview
+
+[T-Lessons](https://tlessons.co.uk/interview-preparation.html) · Careers · 15 min
+
+Research an employer, practise your opening answer and prepare a question of your own.
+
+## How do I prepare for a T Level placement interview?
+
+Find one thing the employer does, choose a real example of a skill you could bring and practise connecting the two aloud. Prepare a question for the team and check the interview arrangements.
+
+## Why this employer?
+
+### 1. Find a detail you can use
+
+Imagine you are interviewing at a local theatre. “I like theatre” could fit any venue. Look up one recent project on the employer’s own website. Who did it help? What did the team do? Write down a fact you could explain in your own words.
+
+### 2. Connect it to an experience
+
+Make three short notes about what caught your attention, something you have tried and what you hope to learn. Examples from college, a hobby or volunteering count. Practise aloud using the notes, then put them away and try again.
+
+### 3. Finish with a real question
+
+Ask about something the advert leaves open, such as how a new student gets feedback. Before the interview, check the time, location or video link, who to contact and any adjustments you need. If you lose your place, it is fine to pause or ask for the question again.
+
+## Worked example
+
+“I saw that your theatre runs relaxed performances. I helped make a picture guide for our college open day and enjoyed finding ways to make the building easier to navigate. I’d love to learn how your team plans the information that visitors get before a show.”
+
+## Your turn
+
+A cycle workshop runs free repair sessions for families. You helped organise a college swap shop. Give a 30-second answer to “Why here?” and ask one follow-up question.
+
+### Sample answer
+
+“Your family repair sessions caught my eye. I organised the welcome desk at our swap shop and liked helping people find what they needed. I’d like to learn how you make first-time visitors feel comfortable. What would I help with during a session?”
+
+## Quick self-check
+
+### What makes the theatre answer specific?
+
+It names a real service, links it to a relevant experience and identifies something to learn.
+
+### What could you say if a question is unclear?
+
+“Could you repeat the last part, please? I want to make sure I cover it.”
+
+### How can you check that an answer sounds natural?
+
+Put your script away. Give the answer twice using three prompts and let the wording change.
+
+## Further reading
+
+[National Careers Service – Interview tips](https://nationalcareers.service.gov.uk/careers-advice/interview-advice)
+
+Optional revision on T-SkiLL — [Organisation Purposes and Sectors](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Organisation%20Purposes%20and%20Sectors). Use the organisation’s purpose to explain why you want to work there.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Writing your first CV
+
+[T-Lessons](https://tlessons.co.uk/writing-a-cv.html) · Careers · 20 min
+
+Turn a college project into a CV entry that shows what you can do.
+
+## What can I put on a CV without paid experience?
+
+Use college projects, hobbies or volunteering to demonstrate the skills listed in the role. For each example, describe one action you took, who it helped and what changed.
+
+## What counts as experience?
+
+### 1. Read the role description
+
+Suppose a support team wants someone who can explain unfamiliar tasks and work with others. Underline those two requirements. They tell you which parts of your experience to put first, even if you have never had a paid job.
+
+### 2. Choose evidence
+
+For each skill, think of a time you used it. A group project, club or volunteering shift can work. Start a bullet with a verb that captures your own contribution. Add who it helped, what you made or changed and how you knew it worked.
+
+### 3. Build a readable first draft
+
+Use simple headings for education, projects, experience and relevant skills. Use an appropriate contact address on the CV you send privately. Check dates, spelling and file format. Keep private details out of classroom examples and public repositories.
+
+## Worked example
+
+“Good at IT” gives no evidence. Try “Wrote a one-page guide to saving coursework and tested it with two classmates. Added screenshots where they got stuck.” Only use numbers you can support.
+
+## Your turn
+
+A job advert asks for teamwork and organisation. You sorted donations at a club with three friends and created labels so volunteers could find supplies. Write one bullet for each skill.
+
+### Sample answer
+
+“Agreed sorting roles with three other volunteers so everyone knew which donations to handle.”  
+“Created shelf labels so volunteers could find supplies by category.” Each statement gives the reader something specific to ask about.
+
+## Quick self-check
+
+### Should every CV use identical project examples?
+
+Choose examples that address the skills in the description. Keep the underlying facts consistent.
+
+### What if you have no measured result?
+
+Describe an observable change, such as a classmate completing a task independently. Avoid guessing percentages.
+
+### Why keep “I led the project” off a CV if you only led one task?
+
+It overstates your responsibility. Name the task you actually led so you can explain it confidently.
+
+## Further reading
+
+[National Careers Service – Writing a CV](https://nationalcareers.service.gov.uk/careers-advice/cv-sections)
+
+Optional revision on T-SkiLL — [Providing Digital Support: Roles, Responsibilities and Skills](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Providing%20Digital%20Support%3A%20Roles%2C%20Responsibilities%20and%20Skills). Pick one skill a support role needs and show how you have practised it.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Answering with STAR
+
+[T-Lessons](https://tlessons.co.uk/star-method.html) · Careers · 12 min
+
+Tell a clear story about a problem you solved and the part you played.
+
+## What does STAR mean in an interview?
+
+STAR stands for situation, task, action and result. Briefly explain the problem and your responsibility, describe what you personally did and finish with the outcome.
+
+## What did you actually do?
+
+### 1. Set the scene
+
+STAR stands for situation, task, action and result. Start with one sentence about what was happening. Then name the task you were responsible for. These two sentences should give the listener enough context to follow your choices.
+
+### 2. Spend time on the action
+
+Explain one decision, why you made it and what you did next. Use “we” for the team goal and “I” for your own actions. If the first idea failed, explain how you changed direction.
+
+### 3. Describe the result
+
+Finish with evidence. Did someone use your guide, complete a trial or give you feedback? A mixed result is still useful if you can explain what you learnt and what you would change.
+
+## Worked example
+
+Situation — Our group’s booking demo showed the wrong day.  
+Task — I had to find the cause before the presentation.  
+Action — I tried two example dates and spotted that the month and day were reversed. I corrected the display and repeated both checks.  
+Result — Both dates displayed correctly in the demo. I added the examples to our checklist.
+
+## Your turn
+
+You had five minutes to introduce a college club. The projector stopped working, so you split the visitors into pairs for a sample activity. Two pairs asked to join. Turn this into four short prompts.
+
+### Sample answer
+
+Situation — The projector failed at the club introduction.  
+Task — I had five minutes to show what the club does.  
+Action — I switched to a paired activity so visitors could try it.  
+Result — Two pairs asked to join. I would keep an offline activity ready next time.
+
+## Quick self-check
+
+### Which part explains your responsibility?
+
+Task. The situation gives the wider context.
+
+### Where would you explain why you changed approach?
+
+Action. Knowing your reasoning helps an interviewer understand your judgement.
+
+### What is missing from “We worked together and it went well”?
+
+A specific contribution and an observable outcome. Say what you did and how you knew it helped.
+
+## Further reading
+
+[National Careers Service – The STAR method](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method)
+
+Optional revision on T-SkiLL — [Stages of a High-Level Problem-Solving Process](https://tskill.co.uk/t-levels/digital-software-development/problem-solving#:~:text=Stages%20of%20a%20High%2DLevel%20Problem%2DSolving%20Process). Choose a problem you solved and explain how you checked the result.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Preparing for an industry placement
+
+[T-Lessons](https://tlessons.co.uk/placement-preparation.html) · Placements · 15 min
+
+Plan your first day, check the arrangements and decide what you want to learn.
+
+## What should I check before starting an industry placement?
+
+Confirm approval with your education provider. Check when and where to arrive, who will meet you, what to wear or bring and how to report a delay. Agree a learning goal with your supervisor.
+
+## Before your first day
+
+### 1. Check the arrangements
+
+An industry placement gives you a chance to apply classroom learning at work. Your education provider should approve the placement and agree arrangements with the employer. Confirm the date, arrival time, entrance, travel plan and the name of the person meeting you.
+
+### 2. Know who to ask
+
+Your supervisor guides your work. Ask about clothing, equipment, induction, safety procedures and how to report absence or concerns. Discuss any support or reasonable adjustments with your college. Keep your college contact details handy.
+
+### 3. Agree one learning goal
+
+Choose a routine task you would like to try with supervision. Ask what a good result looks like and when you can review it. If a task is unclear, pause to check. Tell your supervisor promptly about mistakes and keep workplace information private.
+
+## Worked example
+
+“Hello Jo, I’m looking forward to starting on Monday. I have the 9 am start and main reception in my notes. Could you confirm who I should ask for and whether I need to bring anything for induction? Many thanks, Alex.”
+
+## Your turn
+
+Your welcome message gives you an address and start time, but the building has two entrances. Make a checklist with three questions and a first-week goal.
+
+### Sample answer
+
+Which entrance should I use? Who will meet me? Who should I contact if my bus is delayed?  
+Goal — By Friday, explain the team’s process for logging a request and try one fictional request with my supervisor.
+
+## Quick self-check
+
+### Who should approve your placement?
+
+Your education provider, working with the employer.
+
+### What should you do if a task is unclear?
+
+Ask your supervisor to clarify the intended result and show you the first step.
+
+### Name two things to confirm before you travel.
+
+For example, the exact entrance and the name of the person meeting you.
+
+## Further reading
+
+[Department for Education – Guidance on placements](https://www.gov.uk/government/publications/t-level-industry-placements-guidance-for-providers)
+
+Optional revision on T-SkiLL — [Supporting End Users, Managers and Colleagues](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Supporting%20End%20Users%2C%20Managers%20and%20Colleagues). Identify who can guide you and who will use your work.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Setting a placement goal
+
+[T-Lessons](https://tlessons.co.uk/learning-goals.html) · Placements · 10 min
+
+Agree a small task with your supervisor and decide how to show progress.
+
+## How do I set a useful placement goal?
+
+Agree on a specific task, the support you will have, a deadline and a way to check your work. Pick a review date with your supervisor.
+
+## Turn a wish into a task
+
+### 1. Start with a verb
+
+“Get more confident” is difficult to observe. What could you do if you felt more confident? You might introduce a meeting, explain a diagram or summarise a request. Choose a task that your supervisor agrees is suitable.
+
+### 2. Set the conditions
+
+Say when you will try it, what support you need and how you will know it went well. Use a practice task if real work is unsuitable. Agree the evidence you can record without copying private workplace information.
+
+### 3. Arrange a review
+
+Put a short check-in in the plan. Ask your supervisor for one strength and one change. If the original task becomes unavailable, agree a different way to practise the same skill.
+
+## Worked example
+
+“By Thursday I’ll explain a sample order to my supervisor in under two minutes. I’ll use a checklist for the item, quantity and deadline. Afterwards we’ll compare my summary with the fictional order.”
+
+## Your turn
+
+Rewrite “I want to be better at spreadsheets” as a goal for a single week. Include a check and a fallback if the team is busy.
+
+### Sample answer
+
+“By Friday I’ll sort ten fictional orders by due date, with each row kept together. I’ll check the first and last dates and compare the order IDs with the original. If my supervisor is busy, I’ll ask to review it on Monday.”
+
+## Quick self-check
+
+### What makes “improve teamwork” hard to review?
+
+It does not name an action anyone can observe.
+
+### Who helps decide whether the task is appropriate?
+
+Your supervisor and college contact can agree what fits your placement.
+
+### Why decide on evidence before starting?
+
+It clarifies what success looks like and lets you choose a suitable way to demonstrate it.
+
+## Further reading
+
+[National Careers Service – Developing your skills](https://nationalcareers.service.gov.uk/careers-advice/identifying-skills-and-upskilling)
+
+Optional revision on T-SkiLL — [Benefits of Professional Development](https://tskill.co.uk/t-levels/digital-support-and-security/emerging-issues#:~:text=Benefits%20of%20Professional%20Development). Think about how practising a new skill could help the wider team.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Reflecting on your placement
+
+[T-Lessons](https://tlessons.co.uk/placement-reflection.html) · Placements · 12 min
+
+Write a useful learning log without including private workplace details.
+
+## What should a placement reflection include?
+
+Describe one task, the result, what you learnt and a change you can test next time. Use general descriptions that protect private workplace information.
+
+## From a diary to a learning log
+
+### 1. Choose one moment
+
+“I helped the team all day” is too broad to learn from. Pick a decision you made. Describe the task, what you tried and what happened. Follow your college’s instructions for recording evidence. Leave out names, private files and identifying details.
+
+### 2. Explain the difference
+
+Compare what you expected with what happened. Did you spot a gap, receive feedback or change your approach? Separate observations from guesses about what someone else thought.
+
+### 3. Plan the next attempt
+
+Name a change you can test and how you will judge it. On your next shift, return to the entry and add a sentence on whether it worked.
+
+## Worked example
+
+“I explained a new form to a colleague. They asked twice where to find the reference number. I had skipped that step because I knew the form already. Next time I’ll point it out first and ask them to try a sample.”
+
+## Your turn
+
+You handed over a task and a colleague had to ask when it was due. Write three sentences covering the event, what you learnt and a change you can test.
+
+### Sample answer
+
+“I sent a task summary without the deadline, so my colleague had to ask. I realised I had assumed everyone was in the planning meeting. Next time I’ll include the due date and check whether the handover makes sense on its own.”
+
+## Quick self-check
+
+### How does a reflection differ from a list of jobs?
+
+It explains what changed in your understanding and what you plan to try.
+
+### What evidence could replace a private screenshot?
+
+A general description of the skill or a fictional example agreed with your supervisor.
+
+### When should you revisit the entry?
+
+After trying the change, while you can still compare the two attempts.
+
+## Further reading
+
+[Department for Education – Guidance on placements](https://www.gov.uk/government/publications/t-level-industry-placements-guidance-for-providers)
+
+Optional revision on T-SkiLL — [Kolb's Experiential Learning Cycle and Gibbs' Reflective Cycle](https://tskill.co.uk/t-levels/digital-support-and-security/introduction-to-digital-support#:~:text=Kolb%27s%20Experiential%20Learning%20Cycle%20and%20Gibbs%27%20Reflective%20Cycle). Compare your reflection with the stages of a reflective cycle.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Writing a professional email
+
+[T-Lessons](https://tlessons.co.uk/professional-emails.html) · Workplace skills · 10 min
+
+Write a clear subject line, explain what you need and make it easy to reply.
+
+## How do I ask for something in a work email?
+
+Name the task in the subject line. After a greeting, give a sentence of context, ask for one clear action and explain any deadline. Check the recipient and attachments before sending.
+
+## What should the reader do next?
+
+### 1. Put the topic in the subject
+
+A supervisor looking through a busy inbox can act on “Open day rota – please confirm by Thursday” more easily than “Quick question”. Keep private information out of subject lines.
+
+### 2. Give the request some context
+
+Start with a greeting. Give one sentence about the situation, then ask for the decision or information you need. If a deadline matters, explain why. Use short paragraphs and a sign-off so the reader knows who is asking.
+
+### 3. Check before sending
+
+Read the email from the recipient’s point of view. Check the names, recipients, dates, attachments and permissions. If somebody needs to know immediately, follow the workplace’s agreed urgent contact process.
+
+## Worked example
+
+Subject — Open day rota for Friday  
+  
+Hi Sam,  
+I’m preparing Friday’s welcome desk rota. Could you confirm by midday on Thursday whether you can cover the first hour? I’ll share the final version that afternoon.  
+  
+Thanks,  
+Alex
+
+## Your turn
+
+Rewrite “Hi, where is it? I need it soon.” You need a link to the approved poster by Wednesday morning so you can print it for an event.
+
+### Sample answer
+
+Subject — Approved poster link for Wednesday printing  
+  
+Hi Jo,  
+I’m printing the event posters on Wednesday morning. Could you send me the link to the approved version by Tuesday afternoon, please?  
+  
+Many thanks,  
+Sam
+
+## Quick self-check
+
+### Why does “Quick question” make a weak subject?
+
+It gives the reader no way to identify the task or find the message later.
+
+### Why give the printing time?
+
+It explains the deadline and lets the recipient flag a problem.
+
+### Which checks matter when attaching a file?
+
+Confirm the intended recipients, the correct version and permission to share it.
+
+## Further reading
+
+[W3C – Writing clearly for the web](https://www.w3.org/WAI/tips/writing/)
+
+Optional revision on T-SkiLL — [Digital Communications Responsibilities](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Digital%20Communications%20Responsibilities). Consider who should receive a message and what information they need.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Making feedback useful
+
+[T-Lessons](https://tlessons.co.uk/using-feedback.html) · Workplace skills · 12 min
+
+Ask for a specific example, check your understanding and act on one change.
+
+## What should I do with vague feedback?
+
+Ask for one example, summarise the problem in your own words and agree a small change. Ask the person to try the revised version and tell you whether it helped.
+
+## When you hear “make it clearer”
+
+### 1. Listen for the problem
+
+A supervisor says your update is confusing. Before defending it or rewriting everything, ask where they got stuck. An open question invites detail. “Which part took the longest to follow?” tells you more than “Was it bad?”
+
+### 2. Repeat what you heard
+
+Summarise the issue in your own words and give the other person a chance to correct you. A confusing layout and a missing decision are different problems. Agree which to tackle first.
+
+### 3. Try one change
+
+Revise a small part of the work and ask the reader to use it. Choose a check that matches the original issue, such as finding the next action without asking for help.
+
+## Worked example
+
+“Which part of my update was hard to follow?”  
+“I couldn’t tell if you needed approval.”  
+“So the decision needs to be easier to find. I’ll put it on the first line. Could you check the revised version this afternoon?”
+
+## Your turn
+
+A colleague says your instructions are “too technical”. Write an open question, a possible reply and a change you could check.
+
+### Sample answer
+
+“Where did you first need help?”  
+“I don’t know what export means.”  
+“I’ll describe what the button does and keep its exact label so you can find it. Could you try the first step again?”
+
+## Quick self-check
+
+### What does an open question invite?
+
+A description or example in the other person’s own words.
+
+### Why repeat the feedback before editing?
+
+It gives the reader a chance to correct your interpretation.
+
+### How would you know the instructions improved?
+
+A new reader can complete the step that previously caused confusion.
+
+## Further reading
+
+[National Careers Service – Developing your skills](https://nationalcareers.service.gov.uk/careers-advice/identifying-skills-and-upskilling)
+
+Optional revision on T-SkiLL — [Troubleshooting Conversations: Active Listening, Open Questions and De-escalation](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Troubleshooting%20Conversations%3A%20Active%20Listening%2C%20Open%20Questions%20and%20De%2Descalation). Notice how an open question helps you identify the real issue.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Managing competing deadlines
+
+[T-Lessons](https://tlessons.co.uk/prioritising-work.html) · Workplace skills · 15 min
+
+Spot tasks that depend on others and agree what to do first.
+
+## How should I prioritise two tasks with similar deadlines?
+
+Identify which task other people need first. Work backwards from both deadlines, include time for review and agree a change with your supervisor if the work will not fit.
+
+## Two requests, one morning
+
+### 1. List the constraints
+
+Write each task, its deadline, a rough duration and who is waiting for it. A dependency means one task relies on something else. For example, a poster cannot be printed until someone approves the proof.
+
+### 2. Work backwards
+
+If the printer needs the file by noon and approval takes an hour, the proof needs to reach the reviewer by 11 am at the latest. Leave space for changes. A simple board with To do, Doing, Waiting and Done shows where a task is stuck.
+
+### 3. Raise a clash early
+
+If the time available is too short, tell your supervisor while there are still options. Give the trade-off and recommend a new plan. Check that the people affected know what was agreed.
+
+## Worked example
+
+“The room list is needed at 11 am and the poster needs an hour for approval before noon. I can send the proof at 10 am and finish the list while it’s being checked. Is that the right order?”
+
+## Your turn
+
+It is 9 am. A slide takes 30 minutes to make and 45 minutes to approve before 10.30 am. A separate stock count takes 40 minutes and is due at 11 am. Build a schedule with a little spare time.
+
+### Sample answer
+
+9.00–9.30 — Prepare and send the slide.  
+9.30–10.10 — Count stock while the reviewer works.  
+10.15 — Check approval and allow 15 minutes for changes. Confirm the reviewer is available before relying on this plan.
+
+## Quick self-check
+
+### What is the dependency in the slide task?
+
+The reviewer needs the completed draft before approval can start.
+
+### Why avoid doing the stock count first?
+
+The earliest approval would be 10.55 am, after the slide deadline.
+
+### What if the reviewer cannot start until 10 am?
+
+Flag the clash immediately and ask about a different reviewer or a revised deadline.
+
+## Further reading
+
+[National Careers Service – Developing your skills](https://nationalcareers.service.gov.uk/careers-advice/identifying-skills-and-upskilling)
+
+Optional revision on T-SkiLL — [Gantt Charts, Kanban Boards and Precedence Tables](https://tskill.co.uk/t-levels/digital-support-and-security/introduction-to-digital-support#:~:text=Gantt%20Charts%2C%20Kanban%20Boards%20and%20Precedence%20Tables). Show which jobs are waiting for another task to finish.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Writing a user story
+
+[T-Lessons](https://tlessons.co.uk/user-stories.html) · Digital · 15 min
+
+Turn a vague request into a user need and a result you can test.
+
+## What is a user story in software development?
+
+A user story describes who needs something, what they want to do and why it matters. Add acceptance criteria so the team can check whether the result meets that need.
+
+## What problem are we solving?
+
+### 1. Identify a person and a goal
+
+A college asks for “a better timetable”. Talk to the people who use it. A student moving between rooms wants to find the next class. A tutor might need a list of room changes. Each goal deserves its own story.
+
+### 2. Describe the value
+
+Try “As a … I want … so that …”. The last part explains why the feature matters. “I want a green button” describes a design choice. Ask what the button would let the person do.
+
+### 3. Define acceptance criteria
+
+Acceptance criteria are checks you can use to decide whether the story is satisfied. Describe a starting condition, an action and an observable outcome. Include an edge case where the usual information is missing.
+
+## Worked example
+
+As a student, I want to see my next classroom so that I can get there between lessons.  
+Given a class in B12 at 10 am, when I open the timetable at 9.55 am, it shows B12 and 10 am. If there are no classes left today, it says so.
+
+## Your turn
+
+A library wants a reminder feature. Write a story for someone borrowing a book. Include a check for a loan due tomorrow and another for someone with no loans.
+
+### Sample answer
+
+As a borrower, I want to see upcoming due dates so that I can return my books on time.  
+With a loan due tomorrow, opening my account shows its title and due date. With no loans, the account shows “No books on loan” and no reminders.
+
+## Quick self-check
+
+### What does “so that” capture?
+
+Why the goal matters to the user.
+
+### What makes “the timetable looks good” hard to test?
+
+It gives no observable success condition. Specify the information someone must be able to find.
+
+### Why include a user with no loans?
+
+It defines the empty state and prevents misleading reminders.
+
+## Further reading
+
+[GOV.UK – Writing user stories](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories)
+
+Optional revision on T-SkiLL — [Meeting User Needs and Quality Expectations](https://tskill.co.uk/t-levels/digital-support-and-security/business-context#:~:text=Meeting%20User%20Needs%20and%20Quality%20Expectations). Compare what a user needs with the result your software delivers.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Testing a piece of code
+
+[T-Lessons](https://tlessons.co.uk/testing-software.html) · Digital · 20 min
+
+Choose test data, check the limits of a rule and catch a boundary error.
+
+## What is boundary value testing?
+
+Boundary value testing checks how a rule behaves at and around its limits. For an integer range, compare expected and actual results just below, at and just above each limit.
+
+## Can you find the missing seat?
+
+### 1. Write down the rule
+
+A booking accepts a whole number of seats from 1 to 6 inclusive. Inclusive means both limits are allowed. The number has already been checked to be an integer. For this task we are testing the range check only. Decide your expected answers before reading the code.
+
+### 2. Try the edges
+
+A normal input such as 3 should pass. At the lower boundary try 0, 1 and 2. At the upper boundary try 5, 6 and 7. Record the input, expected result and actual result in separate columns. Compare each row.
+
+### 3. Trace the condition
+
+The code uses 1 <= seats < 6. Read it as “at least 1 and less than 6”. Substitute each number. A failure means the actual result differs from the rule. Change the condition, repeat the failed test, then run the others again to check for regressions.
+
+## Worked example
+
+Input 0 — expect reject, actual reject. Pass.  
+Input 3 — expect accept, actual accept. Pass.  
+Input 6 — expect accept, actual reject. Fail.  
+Input 7 — expect reject, actual reject. Pass.  
+The corrected check is 1 <= seats <= 6.
+
+## Your turn
+
+A different rule accepts whole numbers from 5 to 10 inclusive. The condition is 5 < value <= 10. List six boundary inputs and predict which one fails the test.
+
+### Sample answer
+
+Try 4, 5, 6, 9, 10 and 11. The rule should reject only 4 and 11. The code also rejects 5, so the test for 5 fails. Change the first comparison to <= and repeat all six tests.
+
+## Quick self-check
+
+### Why would testing only 3 seats miss the error?
+
+Both the intended rule and the faulty condition accept 3.
+
+### Does a correctly rejected input count as a failed test?
+
+No. A test passes when the actual result matches the expected result.
+
+### What else would you test if the input came from a text box?
+
+Check blank input, letters and decimals separately. Those cases test input handling before the integer range check.
+
+## Further reading
+
+[Python – Unit testing reference](https://docs.python.org/3/library/unittest.html)
+
+Optional revision on T-SkiLL — [Creating Test Data and Test Plans](https://tskill.co.uk/t-levels/digital-software-development/introduction-to-programming#:~:text=Creating%20Test%20Data%20and%20Test%20Plans). Compare the inputs in your plan with the boundaries of the rule.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Making a page easier to use
+
+[T-Lessons](https://tlessons.co.uk/accessible-content.html) · Digital · 15 min
+
+Improve headings, links and image descriptions on a college event page.
+
+## How can I make web content easier to navigate?
+
+Use descriptive headings, links that name their destination and text alternatives for informative images. Put essential details such as dates and directions in visible page text.
+
+## Can everyone find the event?
+
+### 1. Give the page a structure
+
+Imagine the event date is buried in five paragraphs. Start with a clear page title. Use actual HTML heading elements for sections such as “When and where” and “How to book”. A reader using heading navigation can then jump to the section they need.
+
+### 2. Make links meaningful
+
+Read only the link labels. Would “Click here” tell you which link opens the booking page? Name the action and destination. If a link downloads a file, include its type.
+
+### 3. Describe what matters
+
+If the only copy of a date is inside an image, put it in the page text. For an informative image, provide a text alternative that conveys its purpose. For a decorative flourish, use an empty alt attribute so assistive technology can skip it.
+
+## Worked example
+
+Before — “For information click here.” A poster contains the date.  
+After — “Open evening, 12 March, 5–7 pm, main hall.” The next link reads “Book an open evening place”. A decorative border has alt="".
+
+## Your turn
+
+An art show page has two “More” links and a map showing the only step-free entrance. Write new link labels for a programme and a booking form. Add a text description for the entrance on the north side beside reception.
+
+### Sample answer
+
+“Download the art show programme (PDF)” and “Reserve an art show ticket”.  
+“Step-free access is through the north entrance beside reception.” Keep these directions visible even if the map does not load.
+
+## Quick self-check
+
+### Why use a heading element instead of simply enlarging text?
+
+It identifies the structure to browsers and assistive technology.
+
+### When is an empty alt attribute suitable?
+
+When an image is purely decorative or adds nothing beyond the adjacent text.
+
+### How can you quickly check link quality?
+
+Read the links in isolation. Each should make sense without the surrounding paragraph.
+
+## Further reading
+
+[W3C – Writing for web accessibility](https://www.w3.org/WAI/tips/writing/)
+
+Optional revision on T-SkiLL — [Importance of Digital Inclusion](https://tskill.co.uk/t-levels/digital-support-and-security/emerging-issues#:~:text=Importance%20of%20Digital%20Inclusion). Consider how the same event information can work for different readers.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Planning a revision week
+
+[T-Lessons](https://tlessons.co.uk/revision-plan.html) · Study skills · 15 min
+
+Build a realistic timetable around college, placement days and rest.
+
+## How do I fit revision around a placement?
+
+Plan short sessions around fixed commitments. Start each session with a question, answer it without notes, check your work and schedule another attempt at the parts you missed.
+
+## What will you be able to do?
+
+### 1. Check the time you really have
+
+Put fixed commitments and breaks on paper first. Pick a few short slots when you are likely to have energy. Leave an empty slot for changes. A plan you can repeat is more useful than filling every evening.
+
+### 2. Turn topics into questions
+
+“Revise testing” gives you no finish line. Try “Can I choose boundary values for an inclusive range?” Write a question before each session. Try answering without notes, then check against your course material and correct any gaps.
+
+### 3. Return to the difficult bits
+
+Plan a later attempt using a slightly different example. Mark what you could explain, what you missed and the next question to try. Move time towards the gaps you actually found.
+
+## Worked example
+
+Monday, 20 minutes — Draw a test table from memory, then check it.  
+Wednesday, 15 minutes — Try a different range and explain the two limits.  
+Saturday, 25 minutes — Mix a testing question with an older topic. Keep Sunday as spare time.
+
+## Your turn
+
+You have Tuesday and Friday evenings free for 20 minutes each, plus ten minutes on Sunday. Plan a week around one question you often get wrong.
+
+### Sample answer
+
+Tuesday — Try the question for ten minutes, then check and correct it.  
+Friday — Attempt a new example and explain the correction without notes.  
+Sunday — Do a short recall check and write next week’s first question.
+
+## Quick self-check
+
+### What is weak about “read chapter four”?
+
+It describes an activity without saying what you will be able to explain afterwards.
+
+### What should you do after a wrong answer?
+
+Check a reliable explanation, correct your attempt and schedule another try.
+
+### What if you miss a session?
+
+Use the spare slot or move the highest-priority task. Keep the rest of the week realistic.
+
+## Further reading
+
+[The Learning Scientists – Study techniques](https://www.learningscientists.org/downloadable-materials)
+
+Optional revision on T-SkiLL — [A revision routine that works.](https://tskill.co.uk/guides/how-to-revise-for-the-t-level-core-exam#:~:text=A%20revision%20routine%20that%20works.). Use the routine as a starting point, then adjust it to fit your week.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Reading an exam question
+
+[T-Lessons](https://tlessons.co.uk/exam-questions.html) · Study skills · 12 min
+
+Pick out the instruction, the topic and the details that shape your answer.
+
+## How do I work out what an exam question wants?
+
+Find the command word, identify the topic and check how many points the question requests. Link each point to a detail in the scenario and review the guidance for your qualification.
+
+## What is the question asking?
+
+### 1. Find the instruction
+
+Consider “Explain one benefit of online booking for a small salon that misses calls during appointments.” The command word is explain. For this practice question, give a reason and show how it leads to an outcome. Check your awarding organisation’s own definitions when revising.
+
+### 2. Mark the limits
+
+“One” narrows the answer to one developed benefit. “For a small salon” tells you whose perspective to use. Missing calls is a clue you can connect to the outcome.
+
+### 3. Read the answer back
+
+Underline the benefit and circle the reason. Would the same sentence work for any business? Add a detail from the scenario. Use an official mark scheme for your course when reviewing real practice papers.
+
+## Worked example
+
+Too vague — “Booking online is efficient.”  
+Developed — “A customer can reserve a slot while the stylist is busy with an appointment. The salon can take that booking even though nobody is free to answer the phone.”
+
+## Your turn
+
+Explain one benefit of a live room timetable for a college where students often arrive at the wrong room after last-minute changes. Write two connected sentences.
+
+### Sample answer
+
+“Staff can publish a room change as soon as it happens. Students checking the timetable on the way to class see the new location and are less likely to miss the start.”
+
+## Quick self-check
+
+### What does “one” change in the task?
+
+Develop one point and its reasoning.
+
+### Which scenario detail makes the salon answer relevant?
+
+The stylist cannot always answer a call while working with a client.
+
+### Is the example an official marking rule?
+
+No. It is a practice response. Follow the guidance and marking criteria for your course.
+
+## Further reading
+
+[The Learning Scientists – Study techniques](https://www.learningscientists.org/downloadable-materials)
+
+Optional revision on T-SkiLL — [How to answer exam questions, Part 1 of 4: Read the question](https://tskill.co.uk/t-levels/digital-software-development/security#:~:text=How%20to%20answer%20exam%20questions%2C%20Part%201%20of%204%3A%20Read%20the%20question). Look for the command word and the limits of the question.
+
+Follow your college’s guidance and the instructions for your course.
+
+---
+
+# Checking a source before using it
+
+[T-Lessons](https://tlessons.co.uk/checking-sources.html) · Study skills · 15 min
+
+Compare two claims, trace the original evidence and explain which to trust.
+
+## How can I tell if a source is suitable?
+
+Check who published it, when it was updated and whether it covers the exact issue. Trace important claims back to their original evidence and resolve conflicting advice with the responsible person.
+
+## Two sources disagree
+
+### 1. Define the question
+
+“Which room is the workshop in this Friday?” asks about a specific event and date. A reliable guide to last year’s workshop might still be irrelevant. Write down the exact claim you need to check.
+
+### 2. Trace the evidence
+
+Look for the author, their role, the original document and when it was updated. Follow references back to the source. Two posts quoting the same old notice count as one piece of evidence.
+
+### 3. Check the fit
+
+Compare the audience, date and scope. Look for corrections or an independent confirmation. If two current notices still conflict, ask the responsible organiser before relying on either. Record which source you used and why.
+
+## Worked example
+
+A shared photo of last year’s poster says Room 4. This week’s timetable from the organiser says Room 7 for the same workshop on Friday. Room 7 is better supported because the timetable covers this year’s event and comes from the team responsible.
+
+## Your turn
+
+A blog says a project must be submitted on paper. Your course page says to upload it, but neither page shows a date. Write two checks and a sentence you would send your tutor.
+
+### Sample answer
+
+Check that the course code and assessment year match your project. Look for this year’s official brief. Then ask “Could you confirm the submission method for our current project and point me to the latest instructions?”
+
+## Quick self-check
+
+### Does a recent post always win?
+
+No. It could repeat old or unrelated information. Check its evidence and scope.
+
+### Why might two matching posts be weak evidence?
+
+Both may have copied the same source and its mistakes.
+
+### What should you keep in your notes?
+
+The source title, who published it, the date or version, where you found it and why it supports your claim.
+
+## Further reading
+
+[The Learning Scientists – Study techniques](https://www.learningscientists.org/downloadable-materials)
+
+Optional revision on T-SkiLL — [Sources of Knowledge and Judging Their Reliability and Validity](https://tskill.co.uk/t-levels/digital-support-and-security/introduction-to-digital-support#:~:text=Sources%20of%20Knowledge%20and%20Judging%20Their%20Reliability%20and%20Validity). Ask whether a source is trustworthy and whether it answers this particular question.
+
+Follow your college’s guidance and the instructions for your course.

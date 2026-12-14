@@ -1,0 +1,5 @@
+<h1>Educational disclaimer</h1>
+  <p>Last updated: 14 December 2026.</p>
+  <p>T-Lessons is an independent personal, non-commercial educational project, not an official T Level provider. It is not operated by Freddie Sparrow Limited or affiliated with or endorsed by the Department for Education, UK Government, colleges or awarding organisations.</p>
+  <p>Materials are supplementary general educational information and practice examples, not official course specifications, actual assessment questions or individual professional advice. Check requirements and instructions with your college and awarding organisation. We do not award qualifications, arrange placements or assess eligibility. No educational or employment outcome is guaranteed.</p>
+  <p>External websites are optional, independently controlled and not endorsed by their inclusion. Please report errors, unsafe content or rights concerns through the <a href="contact.html">contact page</a>. The <a href="terms.html">terms of use</a> explain availability and liability. Nothing in this notice limits rights or liability that cannot lawfully be limited.</p>

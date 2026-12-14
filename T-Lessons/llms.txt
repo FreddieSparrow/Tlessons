@@ -1,0 +1,46 @@
+# T-Lessons
+
+> T-Lessons is a free, independent collection of practical lessons for T Level students in England. Freddie Sparrow runs the project personally. No account is needed.
+
+These supplementary resources do not replace college or awarding organisation instructions. T-Lessons does not arrange placements or handle applications. T-SkiLL is an optional, independent revision service.
+
+## Start here
+
+- [About T-Lessons](https://tlessons.co.uk/index.md)
+- [Lesson library](https://tlessons.co.uk/lessons.md)
+
+## Careers
+
+- [Preparing for an interview](https://tlessons.co.uk/interview-preparation.md)
+- [Writing your first CV](https://tlessons.co.uk/writing-a-cv.md)
+- [Answering with STAR](https://tlessons.co.uk/star-method.md)
+
+## Placements
+
+- [Preparing for an industry placement](https://tlessons.co.uk/placement-preparation.md)
+- [Setting a placement goal](https://tlessons.co.uk/learning-goals.md)
+- [Reflecting on your placement](https://tlessons.co.uk/placement-reflection.md)
+
+## Workplace skills
+
+- [Writing a professional email](https://tlessons.co.uk/professional-emails.md)
+- [Making feedback useful](https://tlessons.co.uk/using-feedback.md)
+- [Managing competing deadlines](https://tlessons.co.uk/prioritising-work.md)
+
+## Digital
+
+- [Writing a user story](https://tlessons.co.uk/user-stories.md)
+- [Testing a piece of code](https://tlessons.co.uk/testing-software.md)
+- [Making a page easier to use](https://tlessons.co.uk/accessible-content.md)
+
+## Study skills
+
+- [Planning a revision week](https://tlessons.co.uk/revision-plan.md)
+- [Reading an exam question](https://tlessons.co.uk/exam-questions.md)
+- [Checking a source before using it](https://tlessons.co.uk/checking-sources.md)
+
+## Optional
+
+- [All lessons in one file](https://tlessons.co.uk/llms-full.txt)
+- [Educational disclaimer](https://tlessons.co.uk/disclaimer.html)
+- [Contact](https://tlessons.co.uk/contact.html)

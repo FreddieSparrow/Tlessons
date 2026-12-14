@@ -1,0 +1,4 @@
+<h1>Contact</h1>
+  <p>T-Lessons is run personally by Freddie Sparrow as an independent, non-commercial educational project.</p>
+  <p>Email <a href="mailto:contact@tlessons.co.uk">contact@tlessons.co.uk</a> for general enquiries, accessibility feedback, complaints, privacy requests, copyright concerns or security reports. Include only the information necessary to explain your concern. The mailbox is not an emergency service. See <a href="safeguarding.html">safeguarding</a> for urgent safety concerns and the <a href="privacy.html">privacy notice</a> for how correspondence is handled.</p>
+  <p>For public suggestions and original contributions, <a href="https://github.com/FreddieSparrow/Tlessons" rel="noreferrer noopener">visit the GitHub repository</a>. Do not publish personal details, confidential information, vulnerability exploit details or safeguarding concerns there. Reports involving private information should be sent directly to the project email address.</p>

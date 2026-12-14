@@ -1,0 +1,4 @@
+<h1>Accessibility statement</h1>
+  <p>Last updated: 14 December 2026.</p>
+  <p>We aim to make T-Lessons usable by people with disabilities, including keyboard and screen reader users. The site uses semantic HTML, responsive layouts and visible focus indicators. We aim towards WCAG 2.2 AA, but an independent accessibility audit has not been completed and we do not claim full conformance. External sites may have different accessibility arrangements.</p>
+  <p>If something is difficult to use, please email <a href="mailto:contact@tlessons.co.uk">contact@tlessons.co.uk</a> with the page and a description of the problem. Do not send medical records or other sensitive details. We will consider reasonable adjustments and alternative formats where appropriate. Nothing in this statement removes applicable legal rights. See the <a href="privacy.html">privacy notice</a> for information about correspondence.</p>
