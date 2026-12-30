@@ -1,6 +1,8 @@
 <h1>Privacy notice</h1>
-  <p>Last updated: 14 December 2026.</p>
+  <p>Last updated: 30 December 2026.</p>
   <p>You can read and use T-Lessons without an account. We do not ask you for your name, school, CV or age to read lessons. Search and self-check activities stay in your browser. We do not use advertising, behavioural tracking or student profiles. Our hosting providers still need some technical information to deliver and protect the website.</p>
+  <h2>CV builder</h2>
+  <p>The <a href="cv-builder.html">CV builder</a> runs in your browser. What you type is not sent to us, and the page does not store it. If you download a backup or text file, or save a PDF, that file stays wherever your device puts it and is not encrypted. Your browser, its extensions or your printer may handle what you type or print in their own way. On a shared computer, clear the form, close the browser and delete any files you downloaded.</p>
   <h2>Who is responsible?</h2>
   <p>Freddie Sparrow operates T-Lessons personally, not through Freddie Sparrow Limited, and is the data controller for processing he determines. Contact <a href="mailto:contact@tlessons.co.uk">contact@tlessons.co.uk</a>.</p>
   <h2>ICO registration</h2>

@@ -47,7 +47,7 @@ def icon(name):
 def ext(url,label):
  return f'<a rel="noopener noreferrer" href="{e(url)}">{e(label)} {icon("external")}</a>'
 brand='<a class="brand" href="index.html"><img src="favicon.svg" alt="" width="38" height="38">T-Lessons</a>'
-def page(slug,title,desc,main,cls=''):
+def page(slug,title,desc,main,cls='',assets=''):
  url='https://tlessons.co.uk/'+('' if slug=='index' else slug+'.html')
  head=metadata(slug,title,desc,topics,sources)
  title=e(title)+' | T-Lessons'
@@ -75,7 +75,7 @@ def page(slug,title,desc,main,cls=''):
   {head}
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="lessons.js" defer></script>
+  <script src="lessons.js" defer></script>{assets}
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -98,6 +98,7 @@ def page(slug,title,desc,main,cls=''):
       <nav aria-label="Explore">
         <h2>Explore</h2>
         {link('All lessons','lessons.html')}
+        {link('CV builder','cv-builder.html')}
         {link('About the founder','index.html#about')}
         {link('Contact','contact.html')}
         {ext(github,'GitHub')}
@@ -213,6 +214,7 @@ for idx,d in enumerate(lessons):
  related=ext(href,src)
  if d['source']=='placement':related+=' '+ext('https://www.tlevels.gov.uk/students','Official T Level student information')
  nextlink=(f'<a href="{lessons[idx+1]["slug"]}.html">{lessons[idx+1]["title"]} {icon("arrow")}</a>' if idx+1<len(lessons) else '<a href="lessons.html">Explore all lessons</a>')
+ if slug=='writing-a-cv':related='<a href="cv-builder.html">Make your CV with the T-Lessons CV builder</a>'+related
  question,answer=answers[slug]
  peers=[l for l in lessons if l['topic']==d['topic'] and l!=d]
  other=''.join(f'<li><a href="{l["slug"]}.html">{l["title"]}</a></li>' for l in peers if l["slug"]+'.html' not in nextlink)
@@ -287,5 +289,9 @@ for file in sorted((root/'tools'/'pages').glob('*.inc')):
  title=main.split('</h1>')[0][4:]
  page(file.stem,title,title+' for T-Lessons, an independent educational project for T Level students.',main,'wrap prose')
 page('404','Page not found','Find your way back to T-Lessons.','<h1>Page not found</h1><p>This link may be out of date. <a href="lessons.html">Browse all lessons</a> or <a href="index.html">return home</a>.</p>','wrap prose')
+
+page('cv-builder','Free CV builder for T Level students','Make a CV in your browser and save it as a PDF, with a live preview and no sign-up. For T Level students applying for placements and jobs.',(root/'tools'/'cv-builder.inc').read_text(encoding='utf-8').strip(),'wrap cv','''
+  <link rel="stylesheet" href="cv.css">
+  <script src="cv.js" defer></script>''')
 
 write_editions(topics,sources,paths,tskill)
