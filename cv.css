@@ -1,0 +1,58 @@
+/* Copyright 2026 Freddie Sparrow Limited
+   Licensed under the Apache License, Version 2.0. See LICENSE.
+   SPDX-License-Identifier: Apache-2.0 */
+/* CV builder page only. Adapted from Student CV Maker: form styles changed to match T-Lessons. */
+.cv { padding-block:clamp(2rem,4vw,3.5rem) }
+.cv-head { margin-bottom:2rem; max-width:760px }
+.cv-head .lead { margin-bottom:1rem }
+.cv-credit { margin-top:2rem; max-width:760px }
+.maker { display:grid; gap:1.5rem; grid-template-columns:minmax(0,1fr); align-items:start }
+@media (min-width:1000px) { .maker { grid-template-columns:minmax(0,25rem) minmax(0,1fr) } }
+.maker-panel { background:var(--wash); border:1px solid var(--line); border-radius:16px; padding:1.25rem }
+.maker fieldset { border:0; margin:0 0 1.6rem; padding:0; min-width:0 }
+.maker legend { font-weight:700; font-size:1.18rem; padding:0 }
+.maker label { display:block; font-weight:600; font-size:.95rem; margin:.75rem 0 .25rem }
+.maker input,.maker textarea,.maker select { width:100%; font:inherit; color:inherit; background:#fff; border:1px solid #708a7e; border-radius:8px; padding:.5rem .65rem }
+.maker textarea { min-height:5.5rem; resize:vertical }
+.maker ::placeholder { color:#586e65; opacity:1 }
+.maker :focus-visible { outline-offset:2px }
+.maker .hint { font-size:.9rem; line-height:1.5; margin:.35rem 0 0 }
+.maker .row { display:grid; gap:0 .75rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)) }
+.maker .entry { background:#fff; border:1px solid var(--line); border-radius:10px; padding:.75rem; margin:.75rem 0 }
+.toolbar,.entry-actions { display:flex; flex-wrap:wrap; gap:.5rem; margin:.75rem 0 }
+.maker .btn { min-height:44px; padding:.5rem .9rem; font-size:.95rem }
+.maker .btn.ghost { background:#fff; color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink) }
+.maker .btn.ghost:hover { background:#e0f2de }
+.status { min-height:1.5em; color:#116548; font-size:.95rem }
+.status.bad { color:#b00020 }
+
+/* the CV, on screen and in print */
+.paper-wrap{overflow-x:auto}
+.paper{background:#fff;color:#222;width:100%;max-width:210mm;min-height:297mm;margin:0 auto;padding:16mm 15mm;border:1px solid #ccc;font-size:10.5pt;line-height:1.45;overflow-wrap:anywhere}
+.paper h1{font-size:22pt;margin:0 0 2pt}
+.paper h1,.paper h2{letter-spacing:normal;line-height:1.2}
+.paper h2{font-size:12pt;border-bottom:1pt solid #888;padding-bottom:2pt;margin:12pt 0 6pt}
+.paper p{color:inherit;margin:0 0 4pt;white-space:pre-line}
+.paper .headline{font-size:12pt}
+.paper .cv-contact{display:flex;flex-wrap:wrap;gap:2pt 12pt;margin:0 0 10pt}
+.paper .item{margin:0 0 8pt;break-inside:avoid}
+.paper .item-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12pt;font-weight:700}
+.paper .item-top>:first-child{flex:1 1 12em;min-width:0}
+.paper .when{font-weight:400;max-width:100%}
+.paper ul{margin:3pt 0 0;padding-left:14pt}
+.paper .placeholder{color:#666;font-style:italic}
+.paper.compact{font-size:9.5pt;padding:12mm}
+.paper.compact h1{font-size:18pt}
+.paper.compact h2{margin:8pt 0 4pt}
+.paper.compact .item{margin-bottom:5pt}
+
+@media (max-width:620px) { .paper,.paper.compact { padding:1.25rem; min-height:0 } }
+@media print {
+  @page { size:A4; margin:15mm }
+  .no-print { display:none !important }
+  .cv { padding:0 }
+  .maker { display:block }
+  .paper-wrap { overflow:visible }
+  .paper .placeholder { display:none }
+  .paper,.paper.compact { border:0; max-width:none; min-height:0; margin:0; padding:0 }
+}

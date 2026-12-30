@@ -18,6 +18,10 @@ The static files are ready to serve. There are no runtime dependencies or instal
 - Run `python -B tools/check.py` to check internal links, summaries and discovery files. To preview using HTTP, run `python -m http.server 8000 --bind 127.0.0.1` and visit [localhost](http://127.0.0.1:8000/).
 - The configuration uses [tlessons.co.uk](https://tlessons.co.uk/). Preserve CNAME and .nojekyll when using the existing GitHub Pages setup. If forking for a different domain, change the domain settings, canonical and social URLs, robots, sitemap and publisher details.
 
+## CV builder
+
+[cv-builder.html](cv-builder.html) is adapted from the open-source [Student CV Maker code](https://github.com/freddiesparrowlimited/studentcvmakerpublic), copyright 2026 Freddie Sparrow Limited, under the Apache License 2.0. Keep [NOTICE](NOTICE) and the copyright headers. T-Lessons runs its own copy. The form is in [tools/cv-builder.inc](tools/cv-builder.inc), the behaviour in [cv.js](cv.js) and the screen and print styles in [cv.css](cv.css). The original option to remember a CV in the browser was removed, so the page stores nothing. Update the privacy and cookie notices before changing that.
+
 ## Search and machine-readable editions
 
 [tools/discovery.py](tools/discovery.py) creates the XML sitemap, robots file, JSON-LD, Markdown versions, [llms.txt](llms.txt) and [llms-full.txt](llms-full.txt) from the same lesson text. Each lesson has a canonical HTML URL and links to its Markdown equivalent. The sitemap lists the canonical HTML pages only. Rebuild after editing the lessons to keep editions consistent.

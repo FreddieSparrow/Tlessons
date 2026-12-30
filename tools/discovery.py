@@ -67,7 +67,7 @@ def write_editions(topics, sources, paths, tskill):
              'These supplementary resources do not replace college or awarding organisation instructions. '
              'T-Lessons does not arrange placements or handle applications. '
              'T-SkiLL is an optional, independent revision service.\n')
-    index = intro+'\n## Start here\n\n- [About T-Lessons]('+BASE+'index.md)\n- [Lesson library]('+BASE+'lessons.md)\n'
+    index = intro+'\n## Start here\n\n- [About T-Lessons]('+BASE+'index.md)\n- [Lesson library]('+BASE+'lessons.md)\n- [CV builder]('+address('cv-builder')+')\n'
     catalogue = '# T Level lesson library\n\n'+scope+'\n\n[Browse the HTML lessons]('+address('lessons')+')\n'
     full=[intro]
     for i,topic in enumerate(topics):
@@ -94,7 +94,7 @@ def write_editions(topics, sources, paths, tskill):
                            '## Quick self-check'])
             for question,answer in d['check']:
                 chunks.extend(['### '+question,answer])
-            chunks.extend(['## Further reading',f'[{label}]({link})',
+            chunks.extend(['## Further reading']+(['[Make your CV with the T-Lessons CV builder]('+address('cv-builder')+')'] if slug=='writing-a-cv' else [])+[f'[{label}]({link})',
                            f'Optional revision on T-SkiLL — [{name}]({resource}). {hint}',
                            'Check reliable sources and applicable requirements before relying on this guidance.'])
             md='\n\n'.join(chunks)
